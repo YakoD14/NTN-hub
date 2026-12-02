@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "title": "AST SpaceMobile: Why I'm More Bullish After The Crash",
+      "url": "https://seekingalpha.com/article/4973412-ast-spacemobile-why-im-more-bullish-after-the-crash",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-01T11:01:18Z",
+      "excerpt": "AST SpaceMobile (ASTS) stock is a buy, as 3.3% of subscribers could yield $600 million in annual recurring revenue; consensus projects 241% growth in 2027.",
+      "score": 40,
+      "tag": "AST",
+      "badge": "AST / D2C"
+    },
+    {
       "title": "HubSpot, AST SpaceMobile downgraded: Wall Street’s top analyst calls",
       "url": "https://markets.businessinsider.com/news/stocks/hubspot-ast-spacemobile-downgraded-wall-street-s-top-analyst-calls-1036806389",
       "source": "Markets Insider",
@@ -31,7 +41,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 3,
-  "lastUpdated": "2026-12-01T00:38:06.951281+00:00",
+  "count": 4,
+  "lastUpdated": "2026-12-02T09:44:50.291824+00:00",
   "generator": "github-actions-gnews+fallback"
 }
