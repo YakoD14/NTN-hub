@@ -1,12 +1,12 @@
 {
   "items": [
     {
-      "title": "AST SpaceMobile: Why I'm More Bullish After The Crash",
-      "url": "https://seekingalpha.com/article/4973412-ast-spacemobile-why-im-more-bullish-after-the-crash",
+      "title": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
+      "url": "https://seekingalpha.com/news/4680186-ast-spacemobile-reaffirms-1b-revenue-target-sees-in-house-rockets-halving-satellite-costs",
       "source": "Seeking Alpha",
-      "publishedAt": "2026-12-01T11:01:18Z",
-      "excerpt": "AST SpaceMobile (ASTS) stock is a buy, as 3.3% of subscribers could yield $600 million in annual recurring revenue; consensus projects 241% growth in 2027.",
-      "score": 40,
+      "publishedAt": "2026-12-08T03:50:56Z",
+      "excerpt": "AST SpaceMobile sees $1 billion in first 12 months of commercial service as achievable; BlackFlex could halve satellite costs.",
+      "score": 30,
       "tag": "AST",
       "badge": "AST / D2C"
     },
@@ -32,6 +32,6 @@
     }
   ],
   "count": 3,
-  "lastUpdated": "2026-12-08T00:57:27.672128+00:00",
+  "lastUpdated": "2026-12-08T22:46:50.744246+00:00",
   "generator": "github-actions-gnews+fallback"
 }
