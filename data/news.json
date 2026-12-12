@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "title": "Days after AT&T told FCC to be careful about Spacex's 'inexperience', Elon Musk's company makes fun of AT&T its partner AST SpaceMobile in a letter to the US regulator",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/days-after-att-told-fcc-to-be-careful-about-spacexs-inexperience-elon-musks-company-makes-fun-of-att-its-partner-ast-spacemobile-in-a-letter-to-the-us-regulator/articleshow/136639577.cms",
+      "source": "Times of India",
+      "publishedAt": "2026-12-11T00:57:00Z",
+      "excerpt": "Elon Musk-owned company Spacex has slammed AT&T in a letter to the Federal Communication Commission (FCC).",
+      "score": 74,
+      "tag": "MNO",
+      "badge": "Operator Strategy"
+    },
+    {
       "title": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
       "url": "https://seekingalpha.com/news/4680186-ast-spacemobile-reaffirms-1b-revenue-target-sees-in-house-rockets-halving-satellite-costs",
       "source": "Seeking Alpha",
@@ -31,7 +41,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 3,
-  "lastUpdated": "2026-12-11T04:58:23.511165+00:00",
+  "count": 4,
+  "lastUpdated": "2026-12-12T04:45:04.119204+00:00",
   "generator": "github-actions-gnews+fallback"
 }
