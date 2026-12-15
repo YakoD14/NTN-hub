@@ -11,16 +11,6 @@
       "badge": "Operator Strategy"
     },
     {
-      "title": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
-      "url": "https://seekingalpha.com/news/4680186-ast-spacemobile-reaffirms-1b-revenue-target-sees-in-house-rockets-halving-satellite-costs",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-08T03:50:56Z",
-      "excerpt": "AST SpaceMobile sees $1 billion in first 12 months of commercial service as achievable; BlackFlex could halve satellite costs.",
-      "score": 30,
-      "tag": "AST",
-      "badge": "AST / D2C"
-    },
-    {
       "title": "AST SpaceMobile Makes History in 5G Broadband Cellular Connectivity from Space",
       "url": "https://ast-science.com/2023/09/19/ast-spacemobile-makes-history-in-5g-broadband-cellular-connectivity-from-space/",
       "source": "AST SpaceMobile Press",
@@ -41,7 +31,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 4,
-  "lastUpdated": "2026-12-14T02:54:04.223789+00:00",
+  "count": 3,
+  "lastUpdated": "2026-12-15T09:07:23.057398+00:00",
   "generator": "github-actions-gnews+fallback"
 }
