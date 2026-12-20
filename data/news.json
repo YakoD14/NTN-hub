@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "title": "BT Boss Shelves Starlink Broadband She Admits Is \"So Far Ahead\" As Brussels Tries To Box-Out Musk",
-      "url": "https://www.zerohedge.com/technology/bt-boss-shelves-starlink-broadband-she-admits-so-far-ahead-brussels-boxes-out-musk",
-      "source": "ZeroHedge",
-      "publishedAt": "2026-12-16T08:00:00Z",
-      "excerpt": "EU ministers agreed to reserve two-thirds of the 2 GHz mobile-satellite band for a EU-controlled government operator... yet no European satellite company can deliver phone-to-satellite service...",
-      "score": 64,
-      "tag": "MNO",
-      "badge": "Operator Strategy"
-    },
-    {
       "title": "AST SpaceMobile Makes History in 5G Broadband Cellular Connectivity from Space",
       "url": "https://ast-science.com/2023/09/19/ast-spacemobile-makes-history-in-5g-broadband-cellular-connectivity-from-space/",
       "source": "AST SpaceMobile Press",
@@ -31,7 +21,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 3,
-  "lastUpdated": "2026-12-19T16:15:16.563612+00:00",
+  "count": 2,
+  "lastUpdated": "2026-12-20T02:49:22.919027+00:00",
   "generator": "github-actions-gnews+fallback"
 }
