@@ -21,6 +21,16 @@
       "badge": "Operator Strategy"
     },
     {
+      "title": "AST SpaceMobile Jumps On Wireless Joint Venture Partnership",
+      "url": "https://www.investors.com/news/technology/asts-stock-telecom-stocks-wireless-joint-venture-d2d-services/",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-21T16:53:01Z",
+      "excerpt": "ASTS stock jumped after a wireless joint venture said the company will be a strategic partner for satellite-mobile phone services.",
+      "score": 50,
+      "tag": "AST",
+      "badge": "AST / D2C"
+    },
+    {
       "title": "AST SpaceMobile Makes History in 5G Broadband Cellular Connectivity from Space",
       "url": "https://ast-science.com/2023/09/19/ast-spacemobile-makes-history-in-5g-broadband-cellular-connectivity-from-space/",
       "source": "AST SpaceMobile Press",
@@ -41,7 +51,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 4,
-  "lastUpdated": "2026-12-22T04:50:40.929616+00:00",
+  "count": 5,
+  "lastUpdated": "2026-12-22T18:29:36.633438+00:00",
   "generator": "github-actions-gnews+fallback"
 }
