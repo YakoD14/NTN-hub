@@ -21,6 +21,16 @@
       "badge": "Operator Strategy"
     },
     {
+      "title": "AT&T, T-Mobile, And Verizon Work Together To Eliminate Dead Zones For Good",
+      "url": "https://www.ubergizmo.com/2026/12/ast-spacemobile-dead-zones/",
+      "source": "Ubergizmo",
+      "publishedAt": "2026-12-23T03:21:57Z",
+      "excerpt": "AT&T, T-Mobile, and Verizon picked AST SpaceMobile as the first satellite partner for their joint venture to end US cellular dead zones, with...",
+      "score": 110,
+      "tag": "MNO",
+      "badge": "Operator Strategy"
+    },
+    {
       "title": "AST SpaceMobile Jumps On Wireless Joint Venture Partnership",
       "url": "https://www.investors.com/news/technology/asts-stock-telecom-stocks-wireless-joint-venture-d2d-services/",
       "source": "Investor's Business Daily",
@@ -51,7 +61,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 5,
-  "lastUpdated": "2026-12-23T03:59:41.770607+00:00",
+  "count": 6,
+  "lastUpdated": "2026-12-23T18:23:54.030664+00:00",
   "generator": "github-actions-gnews+fallback"
 }
