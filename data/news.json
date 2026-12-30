@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "title": "AT&T, T-Mobile, And Verizon Work Together To Eliminate Dead Zones For Good",
-      "url": "https://www.ubergizmo.com/2026/12/ast-spacemobile-dead-zones/",
-      "source": "Ubergizmo",
-      "publishedAt": "2026-12-23T03:21:57Z",
-      "excerpt": "AT&T, T-Mobile, and Verizon picked AST SpaceMobile as the first satellite partner for their joint venture to end US cellular dead zones, with...",
-      "score": 110,
-      "tag": "MNO",
-      "badge": "Operator Strategy"
-    },
-    {
       "title": "AST SpaceMobile: This Is Not A Golden Buying Opportunity",
       "url": "https://seekingalpha.com/article/4980455-ast-spacemobile-this-is-not-a-golden-buying-opportunity",
       "source": "Seeking Alpha",
@@ -51,7 +41,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 5,
-  "lastUpdated": "2026-12-29T19:22:29.253040+00:00",
+  "count": 4,
+  "lastUpdated": "2026-12-30T04:07:22.781423+00:00",
   "generator": "github-actions-gnews+fallback"
 }
