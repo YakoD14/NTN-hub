@@ -21,16 +21,6 @@
       "badge": "AST / D2C"
     },
     {
-      "title": "AST SpaceMobile: The Deal I Was Waiting For",
-      "url": "https://seekingalpha.com/article/4980215-ast-spacemobile-the-deal-i-was-waiting-for",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-24T15:48:34Z",
-      "excerpt": "The bull case for AST SpaceMobile: spectrum pooling could cut costs; 50 million subscribers at $2 monthly could yield $1.2 billion annually.",
-      "score": 20,
-      "tag": "AST",
-      "badge": "AST / D2C"
-    },
-    {
       "title": "AST SpaceMobile Makes History in 5G Broadband Cellular Connectivity from Space",
       "url": "https://ast-science.com/2023/09/19/ast-spacemobile-makes-history-in-5g-broadband-cellular-connectivity-from-space/",
       "source": "AST SpaceMobile Press",
@@ -51,7 +41,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 5,
-  "lastUpdated": "2026-12-31T04:18:21.259097+00:00",
+  "count": 4,
+  "lastUpdated": "2026-12-31T19:13:56.448958+00:00",
   "generator": "github-actions-gnews+fallback"
 }
