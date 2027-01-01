@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "title": "The $1 Trillion Satellite Opportunity Behind ASTS",
+      "url": "https://www.europesays.com/3481214/",
+      "source": "EUROPE SAYS",
+      "publishedAt": "2026-12-31T19:23:16Z",
+      "excerpt": "AST SpaceMobile (NASDAQ:ASTS) is building a cellular broadband network in orbit that connects directly to the unmodified phone already in your pocket. It",
+      "score": 40,
+      "tag": "AST",
+      "badge": "AST / D2C"
+    },
+    {
       "title": "AST SpaceMobile: Abandon Ship",
       "url": "https://seekingalpha.com/article/4980960-ast-spacemobile-stock-abandon-ship",
       "source": "Seeking Alpha",
@@ -41,7 +51,7 @@
       "badge": "Operator Strategy"
     }
   ],
-  "count": 4,
-  "lastUpdated": "2027-01-01T04:37:12.063603+00:00",
+  "count": 5,
+  "lastUpdated": "2027-01-01T19:13:42.323261+00:00",
   "generator": "github-actions-gnews+fallback"
 }
